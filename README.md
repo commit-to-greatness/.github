@@ -1,1 +1,3 @@
-# .github
+# *Commit to Greatness – Your Soul’s Calling*
+## *Discover how to commit to greatness through daily spiritual practices, mindset shifts, and inspired action that awaken discipline, purpose, and unstoppable inner power. Transform your life today. Learn how to bridge the gap between where you are and where you want to be. Start your journey now! When you commit to greatness, you don’t just change your life—you awaken a higher version of your soul.* [More details…](https://spiritualkhazaana.com/web-stories/commit-to-greatness-your-souls-calling/)
+## #greatness #spiritualgreatness #commitmenttosuccess #greatnessmindset #inspirationalspiritualjourney #committogreatness #spiritualmotivation #dailyinspiration #purposedrivenlife #unlockyourpotential
